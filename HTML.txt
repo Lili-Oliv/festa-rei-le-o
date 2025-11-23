@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🥳 Convite de Aniversário - Hakuna Matata!</title>
+    <style>
+        /* ---------------------------------- */
+        /* ESTILOS DO TEMA REI LEÃO (FUNDO) */
+        /* ---------------------------------- */
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 0; /* Remove margem padrão para o fundo cobrir tudo */
+            background-color: #f0e68c; /* Cor de fundo amarelada/areia (fallback) */
+            /* ATENÇÃO: Você precisará substituir 'fundo_reileao.jpg' pela URL de uma imagem 
+               de fundo do Rei Leão que você hospedar junto com o arquivo HTML!
+               Por enquanto, estou usando uma cor sólida. Se quiser uma imagem, me avise.
+            */
+            /* background-image: url('fundo_reileao.jpg'); */
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-attachment: fixed;
+            color: #333; /* Cor do texto padrão */
+        }
+        
+        /* ---------------------------------- */
+        /* ESTILOS DO CONVITE */
+        /* ---------------------------------- */
+        .container {
+            max-width: 650px;
+            margin: 40px auto;
+            padding: 30px;
+            background-color: rgba(255, 255, 255, 0.95); /* Fundo branco semi-transparente para leitura */
+            border-radius: 15px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+        }
+        h1 {
+            color: #b8860b; /* Tom dourado/terra */
+            font-size: 2.5em;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            border-bottom: 3px solid #b8860b;
+            padding-bottom: 10px;
+        }
+        
+        /* Estilos para o player de vídeo */
+        #videoPlayer {
+            width: 100%;
+            max-width: 600px;
+            height: auto;
+            border: 5px solid #8b4513; /* Borda marrom */
+            border-radius: 10px;
+            margin: 20px 0;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        /* Estilos para o botão/link de localização */
+        .confirm-link {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 25px;
+            background-color: #ff6347; /* Tom laranja/vermelho (Terra do Orgulho) */
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 1.1em;
+            letter-spacing: 1px;
+            transition: background-color 0.3s, transform 0.2s;
+            border: none;
+        }
+        .confirm-link:hover {
+            background-color: #e55333;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🥳 Bem-Vindo à Terra do Orgulho!</h1>
+        <p>Assista ao nosso recado especial. **Hakuna Matata!**</p>
+
+        <video id="videoPlayer" controls autoplay muted>
+            <source src="teste.mp4" type="video/mp4">
+            Seu navegador não suporta a tag de vídeo.
+        </video>
+
+        <p style="margin-top: 30px; font-size: 1.1em; font-weight: 500;">
+            Veja onde a celebração irá acontecer:
+        </p>
+        <a href="https://share.google/braSX58seG1sYCts6" class="confirm-link" target="_blank">
+            🗺️ Localização da Festa
+        </a>
+        <p style="margin-top: 15px; font-size: 0.9em; color: #666;">
+            Clique para abrir o mapa e traçar sua rota.
+        </p>
+
+    </div>
+</body>
+</html>
